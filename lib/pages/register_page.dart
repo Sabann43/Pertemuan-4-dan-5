@@ -94,7 +94,7 @@ class _RegisterPageState extends State<RegisterPage> {
                     if (_formKey.currentState!.validate()) {
                       Navigator.pushReplacementNamed(context, '/', arguments: {
                         'name': _namaController.text.trim(),
-                        'level': int.parse(_levelController.text.trim()),
+                        'level': int.tryParse(_levelController.text.trim()) ?? 0,
                         'rank': _rankController.text.trim(),
                         'role': _jobController.text.trim(),
                       });

@@ -7,7 +7,7 @@
 
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:salma_application_4/main.dart';
+import 'package:saepul_application_4/main.dart';
 
 void main() {
   testWidgets('App load test', (WidgetTester tester) async {
@@ -15,7 +15,7 @@ void main() {
     await tester.pumpWidget(const MyApp());
 
     // Verify that we start on the register page.
-    expect(find.text('Create Hero Account'), findsOneWidget);
+    expect(find.text('SYSTEM INITIALIZATION'), findsOneWidget);
   });
 
 }

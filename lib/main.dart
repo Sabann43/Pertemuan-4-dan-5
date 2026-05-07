@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:salma_application_4/models/quest_model.dart';
-import 'package:salma_application_4/pages/detail_quest_page.dart';
-import 'package:salma_application_4/pages/register_page.dart';
-import 'package:salma_application_4/widgets/chip_widget.dart';
-import 'package:salma_application_4/widgets/header_widget.dart';
-import 'package:salma_application_4/widgets/quest_widget.dart';
+import 'package:saepul_application_4/pages/login_page.dart';
+import 'package:saepul_application_4/models/quest_model.dart';
+import 'package:saepul_application_4/pages/detail_quest_page.dart';
+import 'package:saepul_application_4/pages/register_page.dart';
+import 'package:saepul_application_4/widgets/chip_widget.dart';
+import 'package:saepul_application_4/widgets/header_widget.dart';
+import 'package:saepul_application_4/widgets/quest_widget.dart';
 
 void main() {
   runApp(const MyApp());
@@ -20,10 +21,13 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData.dark().copyWith(
         scaffoldBackgroundColor: const Color(0xFF0B0E14),
-        primaryColor: const Color(0xFF00F5FF),
+        primaryColor: const Color(0xFF00FF9F),
       ),
       initialRoute: "/register",
       onGenerateRoute: (datas) {
+        if (datas.name == "/login") {
+          return MaterialPageRoute(builder: (_) => const LoginPage());
+        }
         if (datas.name == "/register") {
           return MaterialPageRoute(builder: (_) => const RegisterPage());
         }
@@ -100,13 +104,13 @@ class _HomePageState extends State<HomePage> {
           "Saepul Saban",
           style: TextStyle(
             fontWeight: FontWeight.bold,
-            color: Color(0xFF00F5FF),
+            color: Color(0xFF00FF9F),
             letterSpacing: 2,
           ),
         ),
         backgroundColor: const Color(0xFF151921),
         elevation: 10,
-        shadowColor: const Color(0xFF00F5FF).withOpacity(0.5),
+        shadowColor: const Color(0xFF00FF9F).withOpacity(0.5),
       ),
       body: Container(
         decoration: const BoxDecoration(

@@ -23,13 +23,13 @@ class HeaderWidget extends StatelessWidget {
         borderRadius: BorderRadius.circular(15),
         boxShadow: [
           BoxShadow(
-            color: const Color(0xFF00F5FF).withOpacity(0.1),
+            color: const Color(0xFF00FF9F).withOpacity(0.1),
             blurRadius: 20,
             spreadRadius: 2,
           ),
         ],
         border: Border.all(
-          color: const Color(0xFF00F5FF).withOpacity(0.3),
+          color: const Color(0xFF00FF9F).withOpacity(0.3),
           width: 1,
         ),
       ),
@@ -43,7 +43,7 @@ class HeaderWidget extends StatelessWidget {
                   shape: BoxShape.circle,
                   boxShadow: [
                     BoxShadow(
-                      color: const Color(0xFFFF007F).withOpacity(0.5),
+                      color: const Color(0xFF00FF9F).withOpacity(0.5),
                       blurRadius: 15,
                     ),
                   ],
@@ -53,8 +53,8 @@ class HeaderWidget extends StatelessWidget {
                   backgroundColor: const Color(0xFF0B0E14),
                   child: CircleAvatar(
                     radius: 37,
-                    backgroundImage: const NetworkImage(
-                      "https://images.unsplash.com/photo-1550439062-609e1531270e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80",
+                    backgroundImage: const AssetImage(
+                      "assets/profile.jpg",
                     ),
                   ),
                 ),
@@ -69,10 +69,10 @@ class HeaderWidget extends StatelessWidget {
                   ),
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(8),
-                    color: const Color(0xFFFF007F),
+                    color: const Color(0xFF00FF9F),
                     boxShadow: [
                       BoxShadow(
-                        color: const Color(0xFFFF007F).withOpacity(0.5),
+                        color: const Color(0xFF00FF9F).withOpacity(0.5),
                         blurRadius: 10,
                       ),
                     ],
@@ -106,13 +106,13 @@ class HeaderWidget extends StatelessWidget {
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF00F5FF).withOpacity(0.1),
+                    color: const Color(0xFF00FF9F).withOpacity(0.1),
                     borderRadius: BorderRadius.circular(4),
                   ),
                   child: Text(
                     role.toUpperCase(),
                     style: GoogleFonts.orbitron(
-                      color: const Color(0xFF00F5FF),
+                      color: const Color(0xFF00FF9F),
                       fontSize: 10,
                       fontWeight: FontWeight.bold,
                       letterSpacing: 1.5,
@@ -137,10 +137,10 @@ class HeaderWidget extends StatelessWidget {
                 style: GoogleFonts.russoOne(
                   textStyle: const TextStyle(
                     fontSize: 32,
-                    color: Color(0xFFFF007F),
+                    color: Color(0xFF00FF9F),
                     shadows: [
                       Shadow(
-                        color: Color(0xFFFF007F),
+                        color: Color(0xFF00FF9F),
                         blurRadius: 15,
                       ),
                     ],
